@@ -1,0 +1,1 @@
+KB Kompasset does not collect or store user data.
